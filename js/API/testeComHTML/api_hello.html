@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste API</title>
+</head>
+<body>
+
+</body>
+
+<script>
+    const body = document.querySelector("body");
+    const URL = "http://127.0.0.1:3000/api/v1/hello";
+
+    fetch(URL)
+    .then(res => res.json())
+    .then(data => {
+        body.innerHTML = `<h1>${data.message}</h1>`;
+    })
+    .catch(err => console.error(err));
+</script>
+
+</html>

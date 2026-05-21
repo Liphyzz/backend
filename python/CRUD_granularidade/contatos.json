@@ -1,0 +1,14 @@
+{
+    "alunos": [
+        {
+            "nome": "Maria",
+            "telefone": "12345678910"
+        }
+    ],
+    "professores": [
+        {
+            "nome": "João",
+            "telefone": "10987654321"
+        }
+    ]
+}
